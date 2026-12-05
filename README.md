@@ -2,7 +2,7 @@
 
 An interactive R Shiny dashboard for exploring the **Digitalis Investigation Group (DIG)** trial, which compared digoxin with placebo in 6,800 patients with heart failure.
 
-**Live app:** *add your shinyapps.io link here after deploying*
+**Live app:** *(https://2uxyn1-shivadarshini-28.shinyapps.io/shiny_app/)*
 
 ![Overview](docs/overview.png)
 
